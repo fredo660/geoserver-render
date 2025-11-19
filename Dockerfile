@@ -1,4 +1,4 @@
-FROM eclipse/geoserver:2.24.0
+FROM kartoza/geoserver:2.24.1
 
 ENV GEOSERVER_HOME="/opt/geoserver"
 ENV GEOSERVER_DATA_DIR="/opt/geoserver_data"
