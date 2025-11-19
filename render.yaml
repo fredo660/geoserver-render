@@ -8,6 +8,9 @@ services:
     dockerfilePath: Dockerfile
     autoDeploy: true
 
+    # Render injecte le port réel via $PORT
+    port: 8080  
+
     disk:
       name: geoserver-data
       mountPath: /opt/geoserver_data
