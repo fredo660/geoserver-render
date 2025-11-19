@@ -21,8 +21,8 @@ This project deploys GeoServer on Render using Docker.
 6. Deploy
 
 ## 🔐 Login
-Username: admin
+Username: admin  
 Password: geoserver
 
-GeoServer will be available at:
+GeoServer will be available at:  
 https://<votreserveur>.onrender.com/geoserver

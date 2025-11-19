@@ -9,7 +9,7 @@ services:
     autoDeploy: true
 
     # Render injecte le port réel via $PORT
-    port: 8080  
+    port: $PORT  
 
     disk:
       name: geoserver-data
