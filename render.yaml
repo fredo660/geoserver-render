@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: geoserver
+    env: docker
+    region: frankfurt
+    plan: free
+
+    dockerfilePath: Dockerfile
+    autoDeploy: true
+
+    disk:
+      name: geoserver-data
+      mountPath: /opt/geoserver_data
+      sizeGB: 1
